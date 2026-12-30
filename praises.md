@@ -80,12 +80,14 @@ With You, all is calm.
 I always carry a backpack containing a few cameras: 
 - Canon r7 
 - Canon r100, 
+
 lenses:
 - Ttartisan 25mm
 - Canon rf-s 18-45mm (boring lense)
 - Canon rf-s 100-400mm (stalker lense)
 - Ttartisan 10mm
 - Ttartisan 35mm, 
+
 a tripod, and a drone; I also bring a notebook and a set of pens, as I’m constantly taking photos and writing poetry.
 
 Every weekend, I head out—driving my car or riding my motorcycle—to go camping in the mountains or by a lake. 
