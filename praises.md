@@ -93,4 +93,7 @@ I have a camping backpack that holds my camping gear: a sleeping mat, a sleeping
 
 I also have accounts on several social media platforms with a good number of subscribers.
 
+I am a renowned poet and photographer...
+author of several books
+
 > Thank you God/Mom/Jesus for all in my life...
