@@ -19,7 +19,7 @@ layout: home
 - Everything changes. 
 - Every changes begin in oneself. 
 
-> Cita principal.
+> All expericenced, felt and learned from every situation in your life if for this moment. 
 > > Cita anidada.
 
 ## Thanks
