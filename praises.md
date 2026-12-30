@@ -77,3 +77,20 @@ With You, all is calm.
 
 ## Foolishness and selfishness
 
+I always carry a backpack containing a few cameras: 
+- Canon r7 
+- Canon r100, 
+lenses:
+- Ttartisan 25mm
+- Canon rf-s 18-45mm (boring lense)
+- Canon rf-s 100-400mm (stalker lense)
+- Ttartisan 10mm
+- Ttartisan 35mm, 
+a tripod, and a drone; I also bring a notebook and a set of pens, as I’m constantly taking photos and writing poetry.
+
+Every weekend, I head out—driving my car or riding my motorcycle—to go camping in the mountains or by a lake. 
+I have a camping backpack that holds my camping gear: a sleeping mat, a sleeping bag, and other essentials (a coffee pot, a chair, a fishing rod).
+
+I also have accounts on several social media platforms with a good number of subscribers.
+
+> Thank you God/Mom/Jesus for all in my life...
