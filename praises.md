@@ -19,10 +19,19 @@ layout: home
 - Everything changes. 
 - Every changes begin in oneself. 
 
-> All expericenced, felt and learned from every situation in your life if for this moment. 
-> > Cita anidada.
+> All felt, expericenced and learned from every situation in your life if for this moment. 
 
 ## Thanks
+Thank you God/Mom/Jesus for always being in my life. 
+
+Thank you because with you, I have everything and lack nothing. 
+With you, everything is calmer. 
+
+Peace, diligence, honesty, truthwordness, trustfullness, sincerity and kindness are my instruments. 
+
+Thank you for giving me the ability to feel, experience and learn form every situation that life sends me, and be able to smile out loud with intention of dying, 
+
+
 
 ## Decrets
 
