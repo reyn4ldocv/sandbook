@@ -5,76 +5,74 @@
 layout: home
 ---
 ## Precepts
-- All things are exactly perfect as they are. 
-- If you tnink you are in trouble, then you are in trouble. 
-- If a situation dig not go as planned, it means something better is about to happens  
-- Understand your fears and be gratefull. 
-- Leave behind the past and enjoy the present. 
-- Feel joyness and happiness.
-- Put the desire aside.
-- The best learning is to make mistakes. 
-- Do not compare you to anyone. 
-- You are not the victom. 
-- Every is possible. 
-- Everything changes. 
-- Every changes begin in oneself. 
+- Everything is exactly perfect just as it is.
+- If you believe you are in trouble, then you are in trouble.
+- If a situation did not go as planned, it means something better is about to happen.
+- Understand your fears and be grateful.
+- Leave the past behind and enjoy the present.
+- Feel joy and happiness.
+- Let go of desire.
+- The best learning comes from making mistakes.
+- Do not compare yourself to anyone.
+- You are not the victim.
+- Everything is possible.
+- Everything changes.
+- All change begins within oneself.
 
 > All felt, expericenced and learned from every situation in your life if for this moment. 
 
 ## Thanks
-Thank you God/Mom/Jesus for always being in my life. 
+- Thank you, God/Mom/Jesus, for always being present in my life.
 
-Thank you because with you, I have everything and lack nothing. 
-With you, everything is calmer. 
+- Thank you because, with You, I have everything and lack nothing.
+With You, all is calm.
 
-Peace, diligence, honesty, truthwordness, trustfullness, sincerity and kindness are my instruments. 
+- Peace, diligence, honesty, truthfulness, reliability, sincerity, and kindness are my tools.
 
-Thank you for giving me the ability to feel, experience and learn form every situation that life sends me, and be able to smile out loud with intention of dying, 
+- Thank you for giving me the capacity to feel, experience, and learn from every situation life presents to me, and for the ability to laugh out loud—even in the face of death.
 
-Thank you because I have a good family, good friends and pretty little girls and other people in the world. I wish they have a full, plenty and happy life. 
+- Thank you for the good family, good friends, wonderful girls, and other precious people in my life. I wish for them a full, abundant, and happy existence.
 
-Thank you my Mother for sheltering me as a child on you lap. Thank you 
-because I have a full life being honest and happy with myself. Thanks you for my capacity to live setting the world on fire without any remorse. 
+- Thank you, Mom, for sheltering me in your lap throughout my childhood. Thank you for allowing me to lead a full life—one where I am honest and happy with myself. Thank you for my capacity to live intensely, "setting the world on fire" without a shred of regret.
 
-Thank you because I had a happy life, I have a happy life, and I will have a happy life. Thank you for everything I had, I have, and I will have. 
+- Thank you, because I have had a happy life, I have a happy life, and I will have a happy life. Thank you for everything I have had, have, and will have.
 
 > Thank you my Mother for everything in my life
 
 ## Decrets
 
-- I love myself inconditionally.
-- I can see how good I am. 
-- I can see the goodness I have. 
-- I accept myselft as I am. 
-- I am a magnet of opportunities. 
-- I choose to see opportunitties in every situation that life sends me. 
-- The love of my life and I are united by the infinite. 
-- I feel and breath love. 
-- I am a spiritual and divine being. 
-- Peace, joyness and abundance are my inheritance, Today I claim gratefully my inheritance. 
-- Every cell of my body vibrates in healthy energy. 
-- Leave the thought to Universe. It knows the better and faster way for you.
-- Fill yourself with calm. It is the only way. 
-- The love is in oneself, and not in others. 
-- I love you so much and tnank you for being in my life. 
-- There is no way to happiness. The way is happiness. 
-- I love you and be happy
-- I love you and I am happy. 
+- I love myself unconditionally.
+- I can see the good within me.
+- I can recognize the goodness I possess.
+- I accept myself just as I am.
+- I am a magnet for opportunities.
+- I choose to see opportunities in every situation life presents to me.
+- The love of my life and I are united by the infinite.
+- I feel and breathe love.
+- I am a spiritual and divine being.
+- Peace, joy, and abundance are my birthright; today, I claim my birthright with gratitude.
+- Every cell in my body vibrates with healthy energy.
+- Leave your worries in the hands of the Universe; it knows the best and fastest path for you.
+- Fill yourself with calm; it is the only way.
+- Love resides within oneself, not in others.
+- I love you very much and thank you for being in my life.
+- There is no path to happiness; the path itself is happiness.
+- I love you—be happy.
+- I love you, and I am happy.
 
 ## Silent 
 
-- If you are nervous, shut up...
-- If you are deppressed, shut up... 
-- If you are angry, shut up...
-- If you are hurt, shut up... 
-- If you arrive late for a meeting and you do not know what they are talking about, then shut up...
-- If someone asks a question and You do not know the answer, then shut up...  
-- if no one asks your opinion, shut up...
-- If you do not have anything good to say, shut up...
-- If you have doubts, shut up...
+- If you are nervous, keep quiet...
+- If you are depressed, keep quiet...
+- If you are angry, keep quiet...
+- If you feel hurt, keep quiet...
+- If you arrive late to a meeting and don’t know what is being discussed, then keep quiet...
+- If someone asks a question and you don’t know the answer, then keep quiet...
+- If no one asks for your opinion, keep quiet...
+- If you don’t have anything good to say, keep quiet...
+- If you have doubts, keep quiet...
 
 > Be silent to calm your hearh so soy can take better decisions for your life. 
-
 > THe purpose of life is to be yourself as fully as possible. 
 
 ## Foolishness and selfishness
